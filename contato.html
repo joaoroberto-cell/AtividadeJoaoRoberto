@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokémon Competitivamente</title>
+    <link rel="stylesheet" href="./styles/styleContato.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+    <h1>Contato</h1>
+    <p>Qualquer dúvida, mande uma mensagem!</p>
+    <div class="cabecalho-menu">
+        <img src="./img/pokeball.png" alt="pokébola">
+        <nav class="menu">
+            <a href="combos.html">Combos</a>
+            <a href="montartime.html">Como montar um time</a>
+            <a href="index.html">Início</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <h2 class="subtitulo">Qualquer dúvida, complete as informações abaixo:</h2>
+    <form>
+        <fieldset>
+            <legend>Informe seus dados</legend>
+
+            <label for="nome">Nome:</label>
+                <input type="text" name="nome" id="nome" placeholder="Digite seu nome...">
+                <label for="email">Digite seu Email:</label>
+
+                <input type="email" name="email" id="email" required placeholder="exemplo@gmail.com">
+                <label for="comentario">Comentário</label>
+                
+                <textarea name="comentario" id="comentario" placeholder="Digite seu comentário aqui..." cols="70" rows="10"></textarea><br>
+
+                <button type="submit" onclick="mostrarNome()">Enviar</button>
+        </fieldset>
+    </form>
+    <script src="script.js"></script>
+</main>
+
+<footer class="rodape">
+    <p>
+            &copy Pokémon Competitivamente. Todos os direitos reservados.
+        </p>
+        <p>
+            Para conhecer mais sobre mim <a href="https://joaoroberto-cell.github.io/portifolio/" class="footer-link" target="_blank">clique aqui</a>.
+        </p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #c56fcd;
+    color: white;
+}
+
+h1{
+    padding-top: 10px;
+    font-size: 50px;
+}
+
+.cabecalho {
+    text-align: center;
+    padding: 20px 0 0;
+    background-color: #7833a9;
+}
+
+.cabecalho-menu{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 30px;
+    padding: 10px;
+    background-color: #532474;
+    box-shadow: 0px 5px 5px black;
+}
+
+.menu{
+    margin: auto;
+}
+
+.pokeball{
+    width: 100px;
+}
+
+.menu a{
+    padding: 20px;
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+}
+
+.menu a:hover{
+    background-color: rgb(61, 70, 139);
+    color: rgb(135, 91, 211);
+    border-radius: 80px;
+    transition: 350ms ease;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+    padding: 20px;
+    margin: 40px 50px;
+}
+
+.card {
+    background-color: #2f3640;
+    padding: 20px;
+    margin: 20px 0px;
+    border-radius: 15px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background-color: #353b48;
+}
+
+.empoleon{
+    color: rgb(126, 126, 251);
+}
+
+.wobbuffet{
+    color: rgb(111, 111, 191);
+}
+
+.dragalge{
+    color: #b22d24;
+}
+
+.gourgeist{
+    color: rgb(185, 80, 0);
+}
+
+.ogerpon{
+    color: rgb(72, 173, 72)
+}
+
+.garchomp{
+    color: rgb(68, 45, 162);
+}
+
+img{
+    width: 100px;
+}
+
+.rodape {
+    text-align: center;
+    padding: 15px;
+    background-color: #111;
+}
